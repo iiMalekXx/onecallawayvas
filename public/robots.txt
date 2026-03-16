@@ -1,0 +1,11 @@
+# Allow all search engines to crawl the site
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://onecallawayvas.com/sitemap.xml
+
+# Crawl-delay for polite bots
+Crawl-delay: 1
+
+
